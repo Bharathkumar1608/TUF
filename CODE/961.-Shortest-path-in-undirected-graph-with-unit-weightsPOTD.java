@@ -1,26 +1,4 @@
-class Solution {
-    public int[] shortestPath(int[][] edges, int N, int M) {
-        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
-
-        for(int i = 0; i < N; i++) {
-            adj.add(new ArrayList<>());
-        }
-
-        for(int i = 0; i < M; i++) {
-            int u = edges[i][0];
-            int v = edges[i][1];
-
-            adj.get(u).add(v);
-            adj.get(v).add(u);
-        }
-
-        int[] dist = new int[N];
-
-        for(int i = 0; i < N; i++) {
-            dist[i] = Integer.MAX_VALUE;
-        }
-
-        Queue<Integer> q = new LinkedList<>();
+= new LinkedList<>();
         q.add(0);
         dist[0] = 0;
 
