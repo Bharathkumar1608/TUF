@@ -24,9 +24,4 @@ class Solution {
         arr[i][j]='#';
         boolean l=rec(ind+1,i,j-1,arr,str);
         boolean r=rec(ind+1,i,j+1,arr,str);
-        boolean t=rec(ind+1,i-1,j,arr,str);
-        boolean d=rec(ind+1,i+1,j,arr,str);
-        arr[i][j]=dum;
-        return (l||r||t||d);
-    }
-}
+        bo
