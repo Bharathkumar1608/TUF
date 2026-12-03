@@ -1,4 +1,5 @@
-ist<List<Integer>> combinationSum(int[] candidates, int target) {
+class Solution {
+    public List<List<Integer>> combinationSum(int[] candidates, int target) {
         List<List<Integer>> list=new ArrayList<>();
         rec(0,candidates,list,new ArrayList<>(),target);
         return list;
