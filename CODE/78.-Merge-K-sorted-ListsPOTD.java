@@ -1,5 +1,4 @@
-List<ListNode> heads) {
-        ArrayList<Integer> list=new ArrayList<>();
+);
         int n=heads.size();
         for(int i=0;i<n;i++){
             ListNode temp=heads.get(i);
