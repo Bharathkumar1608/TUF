@@ -1,8 +1,16 @@
 class Solution {
     public int climbStairs(int n) {
-        if(n==0 || n==1){
+        int[] dp=new int[n+1];
+        Arrays.fill(dp,-1);
+        return rec(n,dp);
+    }
+    static int rec(int i,int[] dp){
+        if(i==0 || i==1){
             return 1;
         }
-        return climbStairs(n-1)+climbStairs(n-2);
+        if(dp[i]!=-1){
+            return dp[i];
+        }
+        return dp[i]=rec(i-1,dp)+rec(i-2,dp);
     }
 }
