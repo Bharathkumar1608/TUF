@@ -1,6 +1,10 @@
 class Solution {
     public int houseRobber(int[] money) {
         int n=money.length;
+        if(n==1){
+            return money[0];
+        }
+        if(n == 2) return Math.max(money[0], money[1]);
         int[] dp=new int[n-1];
         dp[0]=money[0];
         dp[1]=Math.max(money[0],money[1]);
