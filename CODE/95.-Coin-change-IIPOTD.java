@@ -5,7 +5,9 @@ class Solution {
         for(int i=0;i<n;i++){
             Arrays.fill(dp[i],-1);
         }
-        return rec(n-1,coins,amount,dp);
+        int ans=rec(n-1,coins,amount,dp);
+        int mod=1000000007;
+        return ans%mod;
     }
     static int rec(int ind,int[] arr,int target,int[][] dp){
         if(target==0){
