@@ -1,11 +1,15 @@
 class Solution {
     public int count(int[] coins, int N, int amount) {
         int n=coins.length;
-        return rec(n-1,coins,amount);
+        int[][] dp=new int[n][amount+1];
+        for(int i=0;i<n;i++){
+            Arrays.fill(dp[i],-1);
+        }
+        return rec(n-1,coins,amount,dp);
     }
-    static int rec(int ind,int[] arr,int target){
+    static int rec(int ind,int[] arr,int target,int[][] dp){
         if(target==0){
-            return 1;
+            return 1; 
         }
         if(ind<0){
             return 0;
@@ -13,6 +17,9 @@ class Solution {
         if(target<0){
             return 0;
         }
-        return rec(ind,arr,target-arr[ind])+rec(ind-1,arr,target);
+        if(dp[ind][target]!=-1){
+            return dp[ind][target];
+        }
+        return rec(ind,arr,target-arr[ind],dp)+rec(ind-1,arr,target,dp);
     }
 }
