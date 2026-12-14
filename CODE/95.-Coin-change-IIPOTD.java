@@ -10,6 +10,7 @@ class Solution {
         return ans%mod;
     }
     static int rec(int ind,int[] arr,int target,int[][] dp){
+        int mod=1000000007;
         if(target==0){
             return 1; 
         }
@@ -22,6 +23,8 @@ class Solution {
         if(dp[ind][target]!=-1){
             return dp[ind][target];
         }
-        return rec(ind,arr,target-arr[ind],dp)+rec(ind-1,arr,target,dp);
+        int t=rec(ind,arr,target-arr[ind],dp);
+        int nt=rec(ind-1,arr,target,dp);
+        return dp[ind][target]=(t+nt)%mod;
     }
 }
