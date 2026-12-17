@@ -1,8 +1,4 @@
-class Solution {
-    public int knapsack01(int[] wt, int[] val, int n, int W) {
-        int[] previous = new int[W + 1];
-
-        for (int i = 0; i < n; i++) {
+++) {
             int[] current = new int[W + 1];
 
             for (int capacity = 0; capacity <= W; capacity++) {
