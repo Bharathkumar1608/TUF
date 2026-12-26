@@ -1,11 +1,4 @@
-class Solution {
-    public int[][] insertNewInterval(int[][] Intervals, int[] newInterval) {
-        List<int[]> ans = new ArrayList<>();
-
-        int i = 0;
-        int n = Intervals.length;
-
-        while (i < n && Intervals[i][1] < newInterval[0]) {
+s[i][1] < newInterval[0]) {
             ans.add(Intervals[i]);
             i++;
         }
