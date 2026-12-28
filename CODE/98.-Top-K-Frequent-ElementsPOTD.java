@@ -1,7 +1,4 @@
-import java.util.*;
-
-class Solution {
-    public int[] topKFrequent(int[] nums, int k) {
+opKFrequent(int[] nums, int k) {
         Map<Integer, Integer> counts = new HashMap<>();
 
         for (int number : nums) {
