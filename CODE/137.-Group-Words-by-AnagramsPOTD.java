@@ -1,5 +1,4 @@
-class Solution {
-    public List<List<String>> groupAnagrams(String[] strs) {
+) {
       HashMap<String,List<String>> map=new HashMap<>();
       List<List<String>> list=new ArrayList<>();
       int n=strs.length;
