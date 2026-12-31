@@ -1,20 +1,16 @@
 class Solution {
-    public int majorityElement(int[] nums) {
-        int cur=nums[0];
-        int cnt=1;
+    public int maxProduct(int[] nums) {
         int n=nums.length;
+        int maxpro=nums[0];
+        int mx=nums[0];
+        int mn=nums[0];
         for(int i=1;i<n;i++){
-            if(cur==nums[i]){
-                cnt++;
-            }
-            else{
-                cnt--;
-            }
-            if(cnt==0){
-                cur=nums[i];
-                cnt=1;
-            }
+            int temp=mx;
+            mx=Math.max(nums[i],Math.max(nums[i]*mx,mn*nums[i]));
+            mn=Math.min(nums[i],Math.min(temp*nums[i],mn*nums[i]));
+            maxpro=Math.max(maxpro,mx);
+
         }
-        return cur;
+        return maxpro;
     }
 }
